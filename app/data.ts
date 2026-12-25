@@ -55,7 +55,7 @@ export const pengalaman = [
       "Mendampingi dosen di dua kelas dengan total sekitar 80 mahasiswa.",
       "Menilai tugas dan evaluasi serta membuka sesi pendampingan dan tanya-jawab.",
     ],
-    tags: ["OOP"],
+    tags: ["OOP", "Java"],
   },
   {
     posisi: "Asisten Praktikum Algoritma Pemrograman 2",
@@ -65,7 +65,7 @@ export const pengalaman = [
       "Membimbing 14 mahasiswa di dua kelas praktikum.",
       "Menilai tugas dan laporan praktikum serta membantu proses debugging.",
     ],
-    tags: ["Tipe Bentukan", "Array", "Searching", "Sorting"],
+    tags: ["Fungsi", "Prosedur", "Tipe Bentukan", "Array", "Searching", "Sorting"],
   },
 ];
 
