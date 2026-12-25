@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Navbar from "./Navbar";
 import Terminal from "./Terminal";
-import { profil, proyek, pengalaman, keahlian, lainnya } from "../updates/7/app/data";
+import { profil, proyek, pengalaman, keahlian, lainnya } from "./data";
 
 export default function Home() {
   return (

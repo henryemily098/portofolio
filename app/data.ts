@@ -36,21 +36,36 @@ export const proyek = [
   }
 ];
 
-export const mengajar = [
+export const pengalaman = [
   {
+    posisi: "Asisten Praktikum Algoritma Pemrograman 1 dan Struktur Data",
+    tempat: "Informatics Lab, Telkom University",
     periode: "Ganjil 2026/2027",
-    jabatan: "Asisten Praktikum Algoritma Pemrograman 1 dan Struktur Data",
-    detail: "Membimbing 13 mahasiswa di dua kelas tentang linked list, stack, queue, dan tree, serta menilai tugas dan membantu debugging.",
+    tugas: [
+      "Membimbing 13 mahasiswa di dua kelas praktikum.",
+      "Menilai tugas dan laporan praktikum serta membantu proses debugging.",
+    ],
+    tags: ["Linked List", "Stack", "Queue", "Tree"],
   },
   {
+    posisi: "Asisten Dosen Pemrograman Berorientasi Objek",
+    tempat: "Fakultas Informatika, Telkom University",
     periode: "Ganjil 2026/2027",
-    jabatan: "Asisten Dosen Pemrograman Berorientasi Objek",
-    detail: "Mendampingi dosen di dua kelas berisi sekitar 80 mahasiswa, menilai tugas, dan membuka sesi tanya-jawab.",
+    tugas: [
+      "Mendampingi dosen di dua kelas dengan total sekitar 80 mahasiswa.",
+      "Menilai tugas dan evaluasi serta membuka sesi pendampingan dan tanya-jawab.",
+    ],
+    tags: ["OOP"],
   },
   {
+    posisi: "Asisten Praktikum Algoritma Pemrograman 2",
+    tempat: "Informatics Lab, Telkom University",
     periode: "Genap 2025/2026",
-    jabatan: "Asisten Praktikum Algoritma Pemrograman 2",
-    detail: "Membimbing 14 mahasiswa di dua kelas tentang tipe data bentukan, array, searching, dan sorting.",
+    tugas: [
+      "Membimbing 14 mahasiswa di dua kelas praktikum.",
+      "Menilai tugas dan laporan praktikum serta membantu proses debugging.",
+    ],
+    tags: ["Tipe Bentukan", "Array", "Searching", "Sorting"],
   },
 ];
 

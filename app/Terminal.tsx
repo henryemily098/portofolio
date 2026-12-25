@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { profil, proyek, pengalaman, keahlian } from "../updates/7/app/data";
+import { profil, proyek, pengalaman, keahlian } from "./data";
 
 const perintah: Record<string, string> = {
   help: "whoami  skills  projects  experience  contact  clear",

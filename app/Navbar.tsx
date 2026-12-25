@@ -1,7 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { profil } from "../updates/7/app/data";
+import { profil } from "./data";
 
 const menu = [
   ["#proyek", "Proyek"],
