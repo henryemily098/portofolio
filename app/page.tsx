@@ -1,19 +1,12 @@
 import Image from "next/image";
+import Navbar from "./Navbar";
 import Terminal from "./Terminal";
 import { profil, proyek, mengajar, keahlian, lainnya } from "./data";
 
 export default function Home() {
   return (
     <>
-      <header className="top"><div className="wrap nav">
-        <a href="#top"><b className="logo">&lt;RASYID /&gt;</b></a>
-        <nav>
-          <a href="#proyek">Proyek</a>
-          <a href="#mengajar">Mengajar</a>
-          <a href="#keahlian">Keahlian</a>
-          <a href="#kontak">Kontak</a>
-        </nav>
-      </div></header>
+      <Navbar />
 
       <main id="top" className="wrap">
         <div className="hero">
