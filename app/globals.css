@@ -51,8 +51,8 @@ section { padding-block: 3rem; scroll-margin-top: 3.5rem; }
 .chips { gap: .5rem; margin-block: .75rem; }
 .redup { color: var(--muted); }
 .log { border-left: 2px solid var(--purple); }
-.log li { position: relative; padding: 0 0 2rem 1.5rem; }
-.log li::before { content: ""; position: absolute; left: -8px; top: .4rem; width: 14px; height: 14px; border-radius: 50%; background: var(--bg); border: 3px solid var(--green); }
+.log > li { position: relative; padding: 0 0 2rem 1.5rem; }
+.log > li::before { content: ""; position: absolute; left: -8px; top: .4rem; width: 14px; height: 14px; border-radius: 50%; background: var(--bg); border: 3px solid var(--green); }
 .hash { font: .8rem var(--mono); color: #facc15; }
 .grid2 { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); }
 dt { font: 700 1rem var(--mono); color: var(--purple); }
@@ -97,3 +97,7 @@ h1, h3, .tautan a, dd { overflow-wrap: anywhere; }
   .sidebar.buka { transform: none; visibility: visible; }
   section { scroll-margin-top: 4rem; }
 }
+
+.tempat { font: .85rem var(--mono); color: var(--purple); }
+.tugas { list-style: square; padding-left: 1.1rem; margin-block: .75rem; color: var(--muted); }
+.tugas li::marker { color: var(--green); }

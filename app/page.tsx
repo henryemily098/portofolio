@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Navbar from "./Navbar";
 import Terminal from "./Terminal";
-import { profil, proyek, mengajar, keahlian, lainnya } from "./data";
+import { profil, proyek, pengalaman, keahlian, lainnya } from "../updates/7/app/data";
 
 export default function Home() {
   return (
@@ -44,14 +44,18 @@ export default function Home() {
           </div>
         </section>
 
-        <section id="mengajar">
-          <h2><span className="hijau">// </span>Pengalaman mengajar</h2>
+        <section id="pengalaman">
+          <h2><span className="hijau">// </span>Pengalaman kerja</h2>
           <ol className="log">
-            {mengajar.map((m, i) => (
-              <li key={m.jabatan}>
-                <span className="hash">commit {["c3a9f1", "b72e0d", "a15c48"][i] ?? i} · {m.periode}</span>
-                <h3>{m.jabatan}</h3>
-                <p className="redup">{m.detail}</p>
+            {pengalaman.map((k) => (
+              <li key={`${k.posisi}-${k.periode}`}>
+                <article className="kartu">
+                  <span className="hash">{k.periode}</span>
+                  <h3>{k.posisi}</h3>
+                  <p className="tempat">@ {k.tempat}</p>
+                  <ul className="tugas">{k.tugas.map((t) => <li key={t}>{t}</li>)}</ul>
+                  <ul className="chips">{k.tags.map((t) => <li key={t}>{t}</li>)}</ul>
+                </article>
               </li>
             ))}
           </ol>

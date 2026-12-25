@@ -1,11 +1,11 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { profil } from "./data";
+import { profil } from "../updates/7/app/data";
 
 const menu = [
   ["#proyek", "Proyek"],
-  ["#mengajar", "Mengajar"],
+  ["#pengalaman", "Pengalaman"],
   ["#keahlian", "Keahlian"],
   ["#kontak", "Kontak"],
 ];

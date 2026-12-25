@@ -1,13 +1,14 @@
 "use client";
 
 import { useState } from "react";
-import { profil, proyek, keahlian } from "./data";
+import { profil, proyek, pengalaman, keahlian } from "../updates/7/app/data";
 
 const perintah: Record<string, string> = {
-  help: "whoami  skills  projects  contact  clear",
+  help: "whoami  skills  projects  experience  contact  clear",
   whoami: `${profil.nama}\n${profil.peran}\n${profil.lokasi}`,
   skills: Object.entries(keahlian).map(([k, v]) => `${k.padEnd(10)} ${v.join(", ")}`).join("\n"),
   projects: proyek.map((p) => `${p.nama}: ${p.deskripsi}${p.url ? `\n${p.url}` : ""}`).join("\n"),
+  experience: pengalaman.map((k) => `${k.periode}  ${k.posisi}`).join("\n"),
   contact: `email    ${profil.email}\ngithub   ${profil.github}\nlinkedin ${profil.linkedin}`,
 };
 
@@ -40,7 +41,7 @@ export default function Terminal() {
         </label>
       </div>
       <div className="cepat">
-        {["help", "skills", "projects", "contact"].map((c) => <button key={c} onClick={() => jalankan(c)}>{c}</button>)}
+        {["help", "skills", "projects", "experience", "contact"].map((c) => <button key={c} onClick={() => jalankan(c)}>{c}</button>)}
       </div>
     </div>
   );
