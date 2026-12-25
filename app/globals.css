@@ -58,3 +58,27 @@ section { padding-block: 3rem; scroll-margin-top: 3.5rem; }
 dt { font: 700 1rem var(--mono); color: var(--purple); }
 section > dl:not(.grid2) > div { margin-bottom: 1rem; }
 footer { border-top: 1px solid var(--line); padding-block: 3rem; }
+
+/* Responsive */
+.hero > * { min-width: 0; }
+h1, h3, .tautan a, dd { overflow-wrap: anywhere; }
+.grid2 { grid-template-columns: repeat(auto-fit, minmax(min(16rem, 100%), 1fr)); }
+
+@media (max-width: 767px) {
+  .nav { flex-direction: column; align-items: center; gap: .5rem; padding-block: .75rem; }
+  .nav nav { justify-content: center; gap: .25rem 1rem; }
+  .nav nav a { padding-block: .35rem; }
+  .hero { gap: 2rem; padding-block: 2rem; text-align: center; }
+  .ring { order: -1; }
+  .ring img { width: min(13rem, 55vw); height: min(13rem, 55vw); }
+  h1 { font-size: clamp(2rem, 10vw, 3rem); }
+  h2 { font-size: 1.5rem; }
+  .peran { font-size: 1.05rem; }
+  .aksi { justify-content: center; }
+  .btn { flex: 1 1 12rem; text-align: center; }
+  .term { font-size: .75rem; }
+  .layar { height: 15rem; }
+  .cepat button { padding: .45rem .8rem; }
+  section { padding-block: 2rem; scroll-margin-top: 6rem; }
+  .kartu { padding: 1rem; }
+}
