@@ -50,7 +50,7 @@ export default function Home() {
             {pengalaman.map((k) => (
               <li key={`${k.posisi}-${k.periode}`}>
                 <article className="kartu">
-                  <span className="hash">{k.periode}</span>
+                  <span className="hash">{k.periode}{k.tanggal && ` · ${k.tanggal}`}</span>
                   <h3>{k.posisi}</h3>
                   <p className="tempat">@ {k.tempat}</p>
                   <ul className="tugas">{k.tugas.map((t) => <li key={t}>{t}</li>)}</ul>

@@ -40,7 +40,8 @@ export const pengalaman = [
   {
     posisi: "Asisten Praktikum Algoritma Pemrograman 1 dan Struktur Data",
     tempat: "Informatics Lab, Telkom University",
-    periode: "Ganjil 2026/2027",
+    periode: "Semester Ganjil 2026/2027",
+    tanggal: "September 2026 - Januari 2026",
     tugas: [
       "Membimbing 13 mahasiswa di dua kelas praktikum.",
       "Menilai tugas dan laporan praktikum serta membantu proses debugging.",
@@ -50,7 +51,8 @@ export const pengalaman = [
   {
     posisi: "Asisten Dosen Pemrograman Berorientasi Objek",
     tempat: "Fakultas Informatika, Telkom University",
-    periode: "Ganjil 2026/2027",
+    periode: "Semester Ganjil 2026/2027",
+    tanggal: "September 2026 - Januari 2026",
     tugas: [
       "Mendampingi dosen di dua kelas dengan total sekitar 80 mahasiswa.",
       "Menilai tugas dan evaluasi serta membuka sesi pendampingan dan tanya-jawab.",
@@ -60,7 +62,8 @@ export const pengalaman = [
   {
     posisi: "Asisten Praktikum Algoritma Pemrograman 2",
     tempat: "Informatics Lab, Telkom University",
-    periode: "Genap 2025/2026",
+    periode: "Semester Genap 2025/2026",
+    tanggal: "Februari 2026 - Juli 2026",
     tugas: [
       "Membimbing 14 mahasiswa di dua kelas praktikum.",
       "Menilai tugas dan laporan praktikum serta membantu proses debugging.",
