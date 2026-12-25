@@ -1,0 +1,58 @@
+import fotoDiri from "@/assets/20250724_165740_006.jpg";
+
+// Semua isi website ada di sini. Edit file ini saja untuk memperbarui teks.
+export const profil = {
+  nama: "Rasyid Ridlo",
+  peran: "Mahasiswa Informatika dan pengembang aplikasi web",
+  ringkas:
+    "Saya membangun aplikasi web dan bot Discord dari frontend sampai database, serta mendampingi praktikum dan perkuliahan pemrograman di Telkom University.",
+  lokasi: "Bogor, Jawa Barat",
+  email: "9c.rasyidridlo@gmail.com",
+  github: "https://github.com/henryemily098",
+  linkedin: "https://www.linkedin.com/in/rasyid-ridlo-3344b9258/",
+  foto: fotoDiri.src,
+};
+
+// Tambah proyek baru dengan menyalin satu blok { ... } di dalam array ini.
+export const proyek = [
+  {
+    nama: "Glitchtrap",
+    deskripsi:
+      "Bot Discord serbaguna bertema Five Nights at Freddy’s yang saya bangun seorang diri dan digunakan di 100 server.",
+    fitur: ["Konfigurasi server", "Moderasi", "Sistem leveling", "Pemutar musik", "Command kustom", "Pemrosesan real-time"],
+    stack: ["Next.js", "Spring Boot", "Discord.js", "PostgreSQL"],
+    gambar: "/img/glitchtrap.svg",
+  },
+];
+
+export const mengajar = [
+  {
+    periode: "Ganjil 2026/2027",
+    jabatan: "Asisten Praktikum Algoritma Pemrograman 1 dan Struktur Data",
+    detail: "Membimbing 13 mahasiswa di dua kelas tentang linked list, stack, queue, dan tree, serta menilai tugas dan membantu debugging.",
+  },
+  {
+    periode: "Ganjil 2026/2027",
+    jabatan: "Asisten Dosen Pemrograman Berorientasi Objek",
+    detail: "Mendampingi dosen di dua kelas berisi sekitar 80 mahasiswa, menilai tugas, dan membuka sesi tanya-jawab.",
+  },
+  {
+    periode: "Genap 2025/2026",
+    jabatan: "Asisten Praktikum Algoritma Pemrograman 2",
+    detail: "Membimbing 14 mahasiswa di dua kelas tentang tipe data bentukan, array, searching, dan sorting.",
+  },
+];
+
+export const keahlian = {
+  Bahasa: ["Python", "JavaScript", "Java", "C/C++", "C#", "GoLang"],
+  Framework: ["Next.js", "Spring Boot", "Node.js (Discord.js)"],
+  Data: ["Pandas", "NumPy", "PostgreSQL"],
+  Tools: ["Git", "GitHub", "Docker"],
+};
+
+export const lainnya = [
+  ["Pendidikan", "S1 Informatika, Telkom University (2024 – sekarang), IPK 3.7"],
+  ["", "SMA Ummul Quro Bogor (2021 – 2024)"],
+  ["Organisasi", "Anggota divisi Entrepreneur dan Event, IMASC Telkom University (2025/2026). Bertugas di Logistik untuk Marketing Class, Marketing Goes To Campus, dan Marlin."],
+  ["Bahasa", "Indonesia (native), Inggris (intermediate)"],
+];
