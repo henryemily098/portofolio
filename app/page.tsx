@@ -41,6 +41,11 @@ export default function Home() {
               <p className="redup">{p.deskripsi}</p>
               <ul className="chips">{p.fitur.map((f) => <li key={f}>{f}</li>)}</ul>
               <p className="hijau">stack: {p.stack.join(", ")}</p>
+              {p.url && (
+                <p className="aksi">
+                  <a className="btn garis" href={p.url} target="_blank" rel="noopener noreferrer">Buka proyek ↗</a>
+                </p>
+              )}
             </article>
             ))}
           </div>

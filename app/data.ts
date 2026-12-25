@@ -1,4 +1,5 @@
 import fotoDiri from "@/assets/20250724_165740_006.jpg";
+import circusBaby from "@/assets/circusbaby-banner.jpeg";
 
 // Semua isi website ada di sini. Edit file ini saja untuk memperbarui teks.
 export const profil = {
@@ -22,7 +23,17 @@ export const proyek = [
     fitur: ["Konfigurasi server", "Moderasi", "Sistem leveling", "Pemutar musik", "Command kustom", "Pemrosesan real-time"],
     stack: ["Next.js", "Spring Boot", "Discord.js", "PostgreSQL"],
     gambar: "/img/glitchtrap.svg",
+    url: ""
   },
+  {
+    nama: "Circus Baby Minigames",
+    deskripsi:
+      "Waktunya berbagi keceriaan! Bantu Circus Baby berlari, melompat, dan membagikan cupcake lezat kepada semua anak sebelum pesta berakhir!",
+    fitur: ["Minigames", "Five Nights at Freddy's", "Sister Location", "Circus Baby"],
+    stack: ["ReactJS"],
+    gambar: circusBaby.src,
+    url: "https://circusbaby.rasyidridlo.my.id/"
+  }
 ];
 
 export const mengajar = [

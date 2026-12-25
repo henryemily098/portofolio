@@ -7,7 +7,7 @@ const perintah: Record<string, string> = {
   help: "whoami  skills  projects  contact  clear",
   whoami: `${profil.nama}\n${profil.peran}\n${profil.lokasi}`,
   skills: Object.entries(keahlian).map(([k, v]) => `${k.padEnd(10)} ${v.join(", ")}`).join("\n"),
-  projects: proyek.map((p) => `${p.nama}: ${p.deskripsi}`).join("\n"),
+  projects: proyek.map((p) => `${p.nama}: ${p.deskripsi}${p.url ? `\n${p.url}` : ""}`).join("\n"),
   contact: `email    ${profil.email}\ngithub   ${profil.github}\nlinkedin ${profil.linkedin}`,
 };
 
