@@ -4,9 +4,10 @@ import { useEffect, useState } from "react";
 import { profil } from "./data";
 
 const menu = [
+  ["#tentang", "Tentang"],
   ["#proyek", "Proyek"],
   ["#pengalaman", "Pengalaman"],
-  ["#keahlian", "Keahlian"],
+  ["#keahlian", "Skills"],
   ["#kontak", "Kontak"],
 ];
 
