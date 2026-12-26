@@ -1,5 +1,6 @@
 import fotoDiri from "@/assets/20250724_165740_006.jpg";
 import circusBaby from "@/assets/circusbaby-banner.jpeg";
+import glitchtrapBanner from "@/assets/Screenshot 2026-12-27 052312.png";
 import sertifAsprak2026 from "@/assets/sertifikat/202526_RASYID_RIDLO_103012400042.jpg";
 
 // Semua isi website ada di sini. Edit file ini saja untuk memperbarui teks.
@@ -23,7 +24,7 @@ export const proyek = [
       "Bot Discord serbaguna bertema Five Nights at Freddy’s yang saya bangun seorang diri dan digunakan di 100 server.",
     fitur: ["Konfigurasi server", "Moderasi", "Sistem leveling", "Pemutar musik", "Command kustom", "Pemrosesan real-time"],
     stack: ["Next.js", "Spring Boot", "Discord.js", "PostgreSQL"],
-    gambar: "/img/glitchtrap.png", // mis. "/img/glitchtrap.png"
+    gambar: glitchtrapBanner.src, // mis. "/img/glitchtrap.png"
     tantangan: "Merancang konsep agar Glitchtrap bisa bekerja dan bermanfaat bagi pengguna Discord.",
     peran: "Full stack termasuk database.",
     hasil: "Digunakan hampir 100 server di Discord.",
